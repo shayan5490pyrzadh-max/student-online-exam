@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex">
+<title>پنل دبیر</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="/style.css"></head><body><main>
+<section id="lg" class="card"><h1>ورود دبیر</h1><input type="password" id="pw" placeholder="رمز عبور" style="width:100%;box-sizing:border-box;font:inherit;padding:8px"><button class="bt" id="lgb">ورود</button><div id="lgm" class="mu"></div></section>
+<section id="tp" class="hid">
+<div class="card hero"><h1>پنل مدیریت دبیر</h1><div id="tabs"></div></div>
+<div class="card"><h1>کنترل آزمون — <span class="tn"></span></h1><div id="tst" class="mu"></div><div id="trm" style="font-size:1.8rem;font-weight:800;direction:ltr"></div>
+<button class="bt" id="bs">شروع آزمون (۱۵ ثانیه دیگر)</button><button class="bt bad" id="be">پایان زودهنگام آزمون</button></div>
+<div class="card"><h1>حضور و غیاب</h1><div id="cnt"></div><div class="mu">فهرست نام دانش‌آموزان کلاس (هر نام در یک خط) برای مشخص‌شدن غایبان:</div><textarea id="ros"></textarea><button class="bt" id="rsv">ذخیره فهرست کلاس</button>
+<textarea id="rep" class="rp" readonly></textarea><button class="bt" id="cp">کپی گزارش حضور و غیاب و نمرات</button><div id="pl"></div></div>
+<div class="card"><h1>پاسخ‌نامه و بارم</h1><div id="kf"></div><button class="bt" id="ksv">ذخیره پاسخ‌نامه</button></div>
+<div class="card"><h1>مدیریت سؤال‌ها</h1><div class="mu">ویرایش، افزودن، حذف و جابه‌جایی سؤال‌ها. تا پایان آزمون در حال اجرا امکان ذخیره نیست. بعد از تغییر ترتیب یا تعداد سؤال‌ها، پاسخ‌نامه را دوباره بررسی کنید.</div><div id="qe"></div><button class="bt" id="qadd">+ افزودن سؤال</button><button class="bt" id="qsv">ذخیره سؤال‌ها</button><div id="qm" class="mu"></div></div>
+<div class="card"><h1>تصحیح و نمرات</h1><button class="bt" id="gr">تصحیح هوشمند پاسخ‌ها</button><div id="gm" class="mu"></div><div style="overflow-x:auto"><table id="rt"></table></div>
+<button class="bt" id="csv">دانلود جدول نمرات (CSV)</button><button class="bt" id="bk">دانلود نسخه پشتیبان کامل (JSON)</button><button class="bt bad" id="rs">پاک‌کردن اطلاعات این کلاس (برای آزمون جدید)</button></div>
+</section></main><script src="/shared.js"></script><script src="/teacher.js"></script></body></html>
